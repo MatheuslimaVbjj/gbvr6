@@ -342,6 +342,99 @@ body.menu-open .mobile-menu{
   margin-bottom:6px;
   font-size:1.2rem;
 }
+.hero-card-media{display:grid;gap:18px}
+.hero-video-main{
+  position:relative;
+  min-height:370px;
+  border-radius:24px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.08);
+  background:#091521;
+}
+.hero-video-main::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(4,10,16,.08), rgba(4,10,16,.74));
+}
+.hero-video-main video,
+.video-chip video,
+.immersive-video video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.video-copy-overlay{
+  position:absolute;
+  left:22px;
+  right:22px;
+  bottom:22px;
+  z-index:2;
+  display:grid;
+  gap:10px;
+}
+.video-copy-overlay strong{
+  font-size:clamp(1.45rem, 2.6vw, 2.2rem);
+  line-height:1.02;
+  max-width:12ch;
+}
+.hero-video-grid{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0,1fr));
+  gap:12px;
+}
+.video-chip{
+  position:relative;
+  min-height:132px;
+  border-radius:20px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.08);
+  background:#091521;
+}
+.video-chip::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(5,10,18,.04), rgba(5,10,18,.66));
+}
+.video-chip span{
+  position:absolute;
+  left:14px;
+  right:14px;
+  bottom:14px;
+  z-index:2;
+  color:#fff;
+  font-size:.86rem;
+  font-weight:600;
+}
+.hero-card-copy{display:grid;gap:8px}
+.immersive-video{
+  position:relative;
+  min-height:560px;
+  border-radius:32px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.08);
+  background:#091521;
+  box-shadow:var(--shadow);
+}
+.immersive-video::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(4,10,16,.1), rgba(4,10,16,.8));
+}
+.immersive-copy{
+  position:absolute;
+  left:clamp(22px, 4vw, 44px);
+  right:clamp(22px, 4vw, 44px);
+  bottom:clamp(22px, 4vw, 44px);
+  z-index:2;
+  max-width:720px;
+  display:grid;
+  gap:16px;
+}
+.immersive-copy h2{max-width:13ch}
 .hero-checklist{
   display:grid;
   gap:12px;
